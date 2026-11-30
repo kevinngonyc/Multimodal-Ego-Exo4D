@@ -1,0 +1,6 @@
+torch>=2.1
+numpy>=1.24
+scipy>=1.10
+transformers>=4.38
+Pillow>=9.5
+opencv-python>=4.8
