@@ -1,0 +1,5 @@
+metric,C0,gain pose,gain gaze,gain pose+gaze,sum of single gains,interaction (both - sum)
+R1@0.5,15.47,0.69,1.24,2.06,1.93,0.14
+R5@0.5,37.41,-0.07,1.38,2.27,1.31,0.96
+mIoU,15.82,0.9,0.57,1.29,1.47,-0.18
+mAP,29.38,1.72,1.81,3.9,3.54,0.36

@@ -1,0 +1,3 @@
+repeated,n,pose gain,gaze gain,pose+gaze gain
+repeated keystep,280,0.7,0.7,2.3
+unique keystep,447,0.7,1.6,1.9

@@ -1,0 +1,9 @@
+scenario,n,pose gain,gaze gain,pose+gaze gain
+Cooking an Omelet,80,-3.1,-0.6,0.6
+Covid-19 Rapid Antigen Test,448,0.3,0.7,2.7
+First Aid - CPR,20,10.0,5.0,7.5
+Fix a Flat Tire - Replace a Bike Tube,36,-4.2,2.8,-5.6
+Install a Wheel,86,2.9,2.9,3.5
+Making Cucumber & Tomato Salad,18,8.3,2.8,2.8
+Making Milk Tea,21,2.4,4.8,-4.8
+Remove a Wheel,18,5.6,2.8,2.8

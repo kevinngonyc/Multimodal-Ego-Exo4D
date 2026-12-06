@@ -1,0 +1,6 @@
+,helped,hurt
+pose only,39,27
+gaze only,47,29
+both single-modality models,30,36
+only the pose+gaze model,33,12
+pose+gaze model (total),85,60
