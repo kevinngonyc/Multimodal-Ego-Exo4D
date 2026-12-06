@@ -1,0 +1,9 @@
+model,seeds,R1@0.5,R5@0.5,mIoU,mAP
++Pose+Gaze (softmax gate),3,14.5 ± 0.3,36.0 ± 0.4,14.2 ± 0.4,30.2 ± 0.6
+"softmax gate, no query",1,12.5,33.8,13.5,28.0
+"softmax gate, static",1,14.4,33.4,14.8,28.6
+"softmax gate, p=0",1,12.1,31.6,13.0,26.1
+"softmax gate, p=0.1",1,12.8,34.7,12.8,27.3
+"softmax gate, p=0.5",1,14.0,34.9,14.1,28.6
+"softmax gate, shuffled aux",1,13.8,35.1,14.1,27.5
++Pose+Gaze (residual gate),3,16.0 ± 1.4,40.0 ± 1.2,16.1 ± 1.2,31.9 ± 1.4

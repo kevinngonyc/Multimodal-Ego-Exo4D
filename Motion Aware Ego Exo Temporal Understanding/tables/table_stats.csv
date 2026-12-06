@@ -1,0 +1,9 @@
+base,new,shared seeds,dR1@0.5 [95% CI],R1 p,dmIoU,mIoU p,McNemar p,dmAP,mAP p
++Pose+Gaze (raw early fusion),+Pose+Gaze (norm. concat),"0,1,2","+3.5 [+1.6, +5.4]",0.001,+3.3,0.0,0.0346,+4.3,0.064
+Ego+Exo (norm.),+Pose+Gaze (norm. concat),"0,1,2","+2.2 [+0.5, +3.8]",0.011,+1.1,0.063,0.0187,+3.3,0.004
+Ego+Exo (norm.),+Pose (norm.),"0,1","+0.7 [-1.2, +2.5]",0.497,+0.9,0.175,0.3143,+1.3,0.233
+Ego+Exo (norm.),+Gaze (norm.),"0,1","+1.2 [-0.6, +3.0]",0.208,+0.6,0.376,0.2276,+1.4,0.065
++Pose+Gaze shuffled (norm.),+Pose+Gaze (norm. concat),0,"+2.8 [+0.1, +5.4]",0.045,+1.7,0.078,0.0544,+1.3,--
++Pose+Gaze (norm. concat),+Pose+Gaze (softmax gate),"0,1,2","-2.9 [-4.9, -1.1]",0.003,-2.8,0.0,0.0168,-2.9,0.003
++Pose+Gaze (norm. concat),+Pose+Gaze (residual gate),"0,1,2","-1.5 [-3.0, +0.0]",0.062,-0.9,0.102,0.2459,-1.1,0.288
+Ego+Exo (norm.),+Pose+Gaze (residual gate),"0,1,2","+0.7 [-1.1, +2.3]",0.426,+0.2,0.766,0.2713,+2.2,0.098
